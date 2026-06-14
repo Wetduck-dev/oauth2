@@ -22,5 +22,5 @@ A Python script for authenticating against a CAS server using the OAuth 2.0 Auth
 
 Clone the repository:
 ```bash
-git clone https://github.com/your-username/oauth2.git
+git clone https://github.com/Wetduck-dev/oauth2.git
 cd atu-cas-oauth2-client
